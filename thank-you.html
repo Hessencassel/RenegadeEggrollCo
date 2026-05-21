@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Inquiry Received — Renegade Roll Co.</title>
+<meta name="robots" content="noindex" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Serif+Display:ital@0;1&family=Inter:wght@400;500;600;700&family=Special+Elite&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="styles.css" />
+<style>
+  .thanks {
+    min-height: 100vh;
+    min-height: 100svh;
+    display: grid;
+    place-items: center;
+    padding: 2rem var(--gutter);
+    position: relative;
+    overflow: hidden;
+  }
+  .thanks-bg {
+    position: absolute;
+    inset: 0;
+    background-image:
+      radial-gradient(circle at 30% 40%, rgba(217, 73, 33, 0.18) 0%, transparent 50%),
+      radial-gradient(circle at 70% 60%, rgba(139, 58, 30, 0.22) 0%, transparent 55%);
+  }
+  .thanks-content {
+    position: relative;
+    z-index: 1;
+    text-align: center;
+    max-width: 640px;
+  }
+  .thanks-stamp {
+    font-family: var(--font-mono);
+    font-size: 0.78rem;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    color: var(--ember);
+    margin-bottom: 1.5rem;
+  }
+  .thanks-title {
+    font-family: var(--font-display);
+    font-size: clamp(3rem, 9vw, 6rem);
+    line-height: 0.95;
+    color: var(--bone);
+    margin-bottom: 1.5rem;
+  }
+  .thanks-title em {
+    font-family: var(--font-serif);
+    font-style: italic;
+    color: var(--ember);
+    font-weight: 400;
+  }
+  .thanks-body {
+    font-size: 1.15rem;
+    color: var(--bone-dim);
+    line-height: 1.6;
+    margin-bottom: 2.5rem;
+  }
+</style>
+</head>
+<body>
+<div class="grain" aria-hidden="true"></div>
+
+<section class="thanks">
+  <div class="thanks-bg" aria-hidden="true"></div>
+  <div class="thanks-content">
+    <p class="thanks-stamp">— Inquiry received —</p>
+    <h1 class="thanks-title">You'll hear back. <em>Soon.</em></h1>
+    <p class="thanks-body">
+      Thanks for reaching out. We answer every catering inquiry within 48 hours. In the meantime, keep an eye on social for our weekly location drops.
+    </p>
+    <a href="/" class="btn btn-primary">
+      <span>Back to the trailer</span>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+    </a>
+  </div>
+</section>
+
+</body>
+</html>
